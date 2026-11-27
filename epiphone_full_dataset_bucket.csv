@@ -606,7 +606,7 @@ Epiphone IBG Les Paul Standard 50's Figured, Washed Cherry Sunburst, Haggerty's 
 Epiphone IBG J-45, Aged Vintage Sunburst Gloss, Haggerty's Music,25061500070, acoustic
 Epiphone Sheraton, Natural, Haggerty's Music, 23031511639, electric_hb
 Epiphone Emily Wolf Sheraton, White Wolf, Haggerty's Music, 24041512786, electric_hb
-Epiphone Mastertone Bowtie Open Back Banjo, Haggerty's Music, Natural, 24101302356, unknown
+Epiphone Mastertone Bowtie Open Back Banjo,Natural, Haggerty's Music, 24101302356, unknown
 Epiphone IBG Les Paul Custom, Heritage Cherry Sunburst, Haggerty's Music,25081522033, electric_solid
 Epiphone IBG J-45 EC,Vintage Sunburst Gloss, Haggerty's Music, 24092301961, acoustic
 Epiphone Thunderbird '64, Silver Mist,Haggerty's Music,23111523878, electric_solid
@@ -813,7 +813,8 @@ Epiphone SG Standard,Ebony,Huber Breese,25121522633,electric_solid
 Epiphone Firebird Electric Guitar,Wine Red,Sweetwater,25081531070,electric_solid
 Epiphone Firebird Electric Guitar,Wine Red,Sweetwater,25081531664,electric_solid
 Epiphone Firebird Electric Guitar,Wine Red,Sweetwater,25091520409,electric_solid
-Epiphone Firebird Electric Guitar,Wine Red,Sweetwater,25091520417,electric_solid
+Epiphone Firebird Electric Guitar,Wine Red,Sweetwater,25091520417,electric_solid,
+Epiphone Firebird Electric Guitar,Wine Red,Sweetwater,25091521386,electric_solid
 Epiphone Firebird Left-handed Electric Guitar,Wine Red,Sweetwater,26061520880,electric_solid
 Epiphone Inspired by Gibson Custom 1963 Firebird V Left-handed Electric Guitar,Polaris White,Sweetwater,26031523166,electric_solid
 Epiphone Inspired by Gibson Custom 1963 Firebird V Left-handed Electric Guitar,Polaris White,Sweetwater,26061529551,electric_solid
@@ -925,3 +926,66 @@ Epiphone EDS-1275, Vintage Cherry, Reverb, 26011523904,electric_solid,
 Epiphone Limited Edition Custom Shop Les Paul Traditional,Ebony,Milwaukee Vintage,14121515281,electric_solid,
 Epiphone Limited Edition Custom Shop Les Paul Traditional,Ebony,Reverb,14101509615,electric_solid,
 Epiphone Les Paul Traditional Pro, Ebony, Chicago Music Exchange, 14021512149,electric_solid,
+Epiphone J-45 Acoustic Guitar,Aged Viper Blue,Sweetwater,24031500100,acoustic,
+Epiphone J-45 Acoustic Guitar,Aged Viper Blue,Sweetwater,24031500102,acoustic
+Epiphone J-45 Acoustic Guitar,Aged Viper Blue,Sweetwater,24031500104,acoustic
+Epiphone J-45 Acoustic Guitar,Aged Viper Blue,Sweetwater,24031500106,acoustic
+Epiphone J-45 Acoustic Guitar,Aged Viper Blue,Sweetwater,24031500111,acoustic
+Epiphone J-45 Acoustic Guitar,Aged Viper Blue,Sweetwater,24031500113,acoustic
+Epiphone J-45 Acoustic Guitar,Aged Viper Blue,Sweetwater,24031500114,acoustic
+Epiphone J-45 Acoustic Guitar,Aged Viper Blue,Sweetwater,24031500197,acoustic
+Epiphone J-45 Acoustic Guitar,Aged Viper Blue,Sweetwater,24031500199,acoustic
+Epiphone J-45 Acoustic Guitar,Aged Viper Blue,Sweetwater,24031500201,acoustic
+Epiphone J-45 Acoustic Guitar,Aged Viper Blue,Sweetwater,24031500310,acoustic
+Epiphone J-45 Acoustic Guitar,Aged Viper Blue,Sweetwater,24031500118,acoustic
+Epiphone J-45 Acoustic Guitar,Aged Viper Blue,Sweetwater,24031500549,acoustic
+Epiphone Masterbilt Frontier Acoustic-electric Guitar,Aged Viper Blue,Sweetwater,23121500159,acoustic
+Epiphone Masterbilt Frontier Acoustic-electric Guitar,Aged Viper Blue,Sweetwater,24021500356,acoustic
+Epiphone Masterbilt Frontier Acoustic-electric Guitar,Aged Viper Blue,Sweetwater,24031500089,acoustic
+Epiphone Masterbilt Frontier Acoustic-electric Guitar,Aged Viper Blue,Sweetwater,24031500095,acoustic
+Epiphone Masterbilt Frontier Acoustic-electric Guitar,Aged Viper Blue,Sweetwater,24031500098,acoustic
+Epiphone Inspired by Gibson Futura RD Custom,Midnight Ember Shift,Sweetwater,26081526576,electric_solid
+Epiphone Inspired by Gibson Futura RD Custom,Midnight Ember Shift,Sweetwater,26081523705,electric_solid
+Epiphone Inspired by Gibson Custom 1942 Banner J-45,Vintage Sunburst, Haggertys Music,26061501192,acoustic,
+Epiphone IGC 1957 Les Paul Goldtop Reissue, Double Gold,Haggertys,26041522050,electric_solid,
+Epiphone IGC 1957 Les Paul Goldtop Reissue, Double Gold,Haggertys,26041522046,electric_solid,
+Epiphone IGC 1957 SJ-200 Reissue, Antique Natural,Haggertys,26041501223,acoustic,
+Epiphone IGC 1957 SJ-200 Reissue, Antique Natural,Haggertys,26041501005,acoustic,
+Epiphone IGC 1959 Les Paul Standard Reissue Electric Guitar, Dark Burst,Haggertys,26041523423,electric_solid,
+Epiphone IGC 1959 Les Paul Standard Reissue Electric Guitar, Golden Poppy Burst,Haggertys,26041523456,electric_solid,
+Epiphone IGC 1959 Les Paul Standard Reissue Electric Guitar, Golden Poppy Burst,Haggertys,26041523444,electric_solid,
+Epiphone IGC 1959 Les Paul Standard Reissue Electric Guitar, Washed Bourbon Burst,Haggertys,26041520459,electric_solid,
+Epiphone IGC 1963 Dove Reissue,Natural,Haggertys,26061501117,acoustic,
+Epiphone Inspired by Gibson Custom Alex Lifeson 1976 ES-355 Reissue Electric Guitar,Alpine White,Sweetwater,26071510693,electric_hb
+Epiphone Inspired by Gibson Custom Alex Lifeson 1976 ES-355 Reissue Electric Guitar,Alpine White,Sweetwater,26071513303,electric_hb
+Epiphone Inspired by Gibson Custom Alex Lifeson 1976 ES-355 Reissue Electric Guitar,Alpine White,Sweetwater,26071513306,electric_hb
+Epiphone Inspired by Gibson Custom Alex Lifeson 1976 ES-355 Reissue Electric Guitar,Alpine White,Sweetwater,26071513429,electric_hb
+Epiphone Inspired by Gibson Custom Alex Lifeson 1976 ES-355 Reissue Electric Guitar,Alpine White,Sweetwater,26071510799,electric_hb
+Epiphone Explorer '80s EMG Electric Guitar,Classic White,Sweetwater,26071527858,electric_solid
+Epiphone Explorer '80s EMG Electric Guitar,Classic White,Sweetwater,26071530969,electric_solid
+Epiphone Explorer '80s EMG Electric Guitar,Classic White,Sweetwater,26071530976,electric_solid
+Epiphone Explorer '80s EMG Electric Guitar,Classic White,Sweetwater,26071532071,electric_solid
+Epiphone Explorer '80s EMG Electric Guitar,Classic White,Sweetwater,26071533080,electric_solid
+Epiphone Prophecy Les Paul Electric Guitar,Forest Phantom Satin,Sweetwater,26051523884,electric_solid
+Epiphone Inspired by Gibson Custom 1962 ES-335 Reissue Semi-hollow Electric Guitar,Vintage Burst,Sweetwater,26071512759,electric_hb
+Epiphone Inspired by Gibson Custom 1962 ES-335 Reissue Semi-hollow Electric Guitar,Vintage Burst,Sweetwater,26081510161,electric_hb
+Epiphone Inspired by Gibson Custom 1962 ES-335 Reissue Semi-hollow Electric Guitar,Vintage Burst,Sweetwater,26081510165,electric_hb
+Epiphone Inspired by Gibson Custom 1962 ES-335 Reissue Semi-hollow Electric Guitar,Vintage Burst,Sweetwater,26081510287,electric_hb
+Epiphone Inspired by Gibson Custom 1962 ES-335 Reissue Semi-hollow Electric Guitar,Vintage Burst,Sweetwater,26081510159,electric_hb
+Epiphone Inspired by Gibson Futura RD Custom Electric Guitar,Midnight Ember Shift,Sweetwater,26081526619,electric_solid
+Epiphone Inspired by Gibson Futura RD Custom Electric Guitar,Midnight Ember Shift,Sweetwater,26081526625,electric_solid
+Epiphone Inspired by Gibson Futura RD Custom Electric Guitar,Midnight Ember Shift,Sweetwater,26081526630,electric_solid
+Epiphone Inspired by Gibson Futura RD Custom Electric Guitar,Midnight Ember Shift,Sweetwater,26081526634,electric_solid
+Epiphone Inspired by Gibson Futura RD Custom Electric Guitar,Midnight Ember Shift,Sweetwater,26091526541,electric_solid
+Epiphone Prophecy Les Paul Baritone Electric Guitar,Obsidian Storm Satin,Sweetwater,26051529616,electric_solid
+Epiphone Prophecy Les Paul Baritone Electric Guitar,Obsidian Storm Satin,Sweetwater,26061520018,electric_solid
+Epiphone Prophecy Les Paul Baritone Electric Guitar,Obsidian Storm Satin,Sweetwater,26061520543,electric_solid
+Epiphone Prophecy Les Paul Baritone Electric Guitar,Obsidian Storm Satin,Sweetwater,26061521054,electric_solid
+Epiphone Prophecy Les Paul Baritone Electric Guitar,Obsidian Storm Satin,Sweetwater,26061521063,electric_solid
+Epiphone Prophecy Les Paul Electric Guitar,Obsidian Storm Satin,Sweetwater,26051523405,electric_solid
+Epiphone Prophecy Les Paul Electric Guitar,Obsidian Storm Satin,Sweetwater,26051525311,electric_solid
+Epiphone Prophecy Les Paul Electric Guitar,Obsidian Storm Satin,Sweetwater,26051526303,electric_solid
+Epiphone Prophecy Les Paul Electric Guitar,Obsidian Storm Satin,Sweetwater,26051526763,electric_solid
+Epiphone Prophecy Les Paul Electric Guitar,Obsidian Storm Satin,Sweetwater,26051523390,electric_solid
+
+
