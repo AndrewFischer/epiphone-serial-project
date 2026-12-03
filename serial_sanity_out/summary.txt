@@ -3,8 +3,8 @@ Serial column: Serial
 Model column: Model
 Dedupe: OFF
 
-Rows processed (post-dedupe if ON): 988
-Valid serials: 988
+Rows processed (post-dedupe if ON): 1000
+Valid serials: 1000
 Invalid serials: 0
 
 Invalid reasons (count):
@@ -12,9 +12,9 @@ Invalid reasons (count):
 Examples by invalid reason (raw -> norm):
 
 n by FF (VALID serials only):
-  - 15: 819
-  - 23: 131
-  - 13: 12
+  - 15: 821
+  - 23: 137
+  - 13: 16
   - 29: 10
   - 20: 6
   - 18: 3
