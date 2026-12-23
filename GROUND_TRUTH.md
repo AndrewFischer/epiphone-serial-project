@@ -93,7 +93,9 @@ Cannot
 
 FF Factory Codes
 Confirmed elsewhere with high confidence.
+* 11 — China (factory unknown; observed)
 * 13 — China
+* 14 — China (factory unknown DaeWon?; observed)
 * 15 — Qingdao, China
 * 16 — Qingdao, China
 * 21 — Unsung, Korea
